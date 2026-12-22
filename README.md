@@ -6,6 +6,8 @@
 
 <h1 align="center">flconsole — free Upwork MCP server</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-droopboop-flconsole-upwork-mcp-217b6c7c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-droopboop-flconsole-upwork-mcp-217b6c7c)
+
 <p align="center">
   New Upwork jobs for Claude Code, Codex, Cursor and the Claude app.<br>
   Your agent finds new jobs, reads them and shows you the ones that fit.
